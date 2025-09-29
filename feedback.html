@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StudyTime ~ Feedback</title>
+</head>
+<body>
+  <header>
+    <h1>Feedback Form</h1>
+    <p>We would love to hear your thoughts! Please fill in the details below.</p>
+  </header>
+
+  <main>
+    <form action="thankyou.html" >
+      
+      <label for="username">Name:</label><br>
+      <input type="text" id="username" name="username" required><br><br>
+
+      <label for="age">Age:</label><br>
+      <input type="number" id="age" name="age" min="10" max="100" required><br><br>
+
+      <label>Gender:</label><br>
+      <input type="radio" id="male" name="gender" value="Male" required>
+      <label for="male">Male</label>
+      <input type="radio" id="female" name="gender" value="Female">
+      <label for="female">Female</label>
+      <input type="radio" id="other" name="gender" value="Other">
+      <label for="other">Other</label><br><br>
+
+      <label for="dob">Date of Birth:</label><br>
+      <input type="date" id="dob" name="dob" required><br><br>
+
+      <label for="interest">Fields of Interest:</label><br>
+      <input type="checkbox" id="science" name="interest" value="Science">
+      <label for="science">Science</label>
+      <input type="checkbox" id="commerce" name="interest" value="Commerce">
+      <label for="commerce">Commerce</label>
+      <input type="checkbox" id="arts" name="interest" value="Arts">
+      <label for="arts">Arts</label>
+      <input type="checkbox" id="technology" name="interest" value="Technology">
+      <label for="technology">Technology</label><br><br>
+
+      <label for="city">Select Your City:</label><br>
+      <select id="city" name="city" required>
+        <option value="">--Select City--</option>
+        <option value="New Delhi">New Delhi</option>
+        <option value="Mumbai">Mumbai</option>
+        <option value="Bangalore">Bangalore</option>
+        <option value="Chennai">Chennai</option>
+        <option value="Kolkata">Kolkata</option>
+      </select>
+      
+      <br><br>
+
+      <label for="timetable">Upload Your Timetable (PDF):</label><br>
+      <input type="file" id="timetable" name="timetable" accept=".pdf">
+      
+      <br><br>
+
+      <button type="submit">Submit Feedback</button>
+    </form>
+  </main>
+</body>
+</html>
